@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">OrderBooking</string>
+    <string name="login">Login</string>
+    <string name="userName">User Name</string>
+    <string name="password">Password</string>
+    <string name="load">Load</string>
+    <string name="find">Add</string>
+    <string name="Cancel">Cancel</string>
+    <string name="default_web_client_id">776017855206-ph50i4plmbg7o8n2e5fbiu214ldbgdbs.apps.googleusercontent.com</string>
+    <string name="sign_in">Google Account Sign In</string>
+    <string name="appVersion">Version:1.0.0_20250203</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "474111726963",
+    "project_id": "orderbooking-27-02-25",
+    "storage_bucket": "orderbooking-27-02-25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474111726963:android:8eb04dfab12cae5441e106",
+        "android_client_info": {
+          "package_name": "com.cov.orderbooking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9RDxPScMc6byI65EtZupMfm7Q908daBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
